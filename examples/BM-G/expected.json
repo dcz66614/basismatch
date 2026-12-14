@@ -1,0 +1,26 @@
+{
+  "preset_id": "BM-G",
+  "scenario": "Combined: dividend, withholding, FX and fees differ",
+  "expected_verdict": "RECONCILED",
+  "strategy_raw_cumulative_eur": "0.02571997437945550625",
+  "benchmark_raw_cumulative": "0.019820735",
+  "strategy_normalized_cumulative": "0.044714788719815793402777778",
+  "benchmark_normalized_cumulative": "0.02898566161750390625",
+  "normalized_spread": "0.015729127102311887152777778",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "component_reconciled",
+  "difference_fields": [
+    "return_basis",
+    "fee_basis",
+    "currency",
+    "fx_fixing"
+  ],
+  "waterfall_step_order": [
+    "dividend_basis",
+    "withholding",
+    "fee",
+    "fx",
+    "compounding"
+  ],
+  "notes": "Raw spread across EUR/USD is not comparable; normalized spread converts strategy to USD net TR net of fees. FX quote: USD per 1 EUR (book 6.3)."
+}

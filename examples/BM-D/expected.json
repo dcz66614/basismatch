@@ -1,0 +1,23 @@
+{
+  "preset_id": "BM-D",
+  "scenario": "Gross vs Net fees",
+  "expected_verdict": "RECONCILED",
+  "strategy_cumulative": "0.028639707",
+  "benchmark_raw_cumulative": "0.031700384",
+  "benchmark_normalized_cumulative": "0.029863250504",
+  "raw_spread": "-0.003060677",
+  "normalized_spread": "-0.001223543504",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "component_reconciled",
+  "difference_fields": [
+    "fee_basis"
+  ],
+  "waterfall_step_order": [
+    "dividend_basis",
+    "withholding",
+    "fee",
+    "fx",
+    "compounding"
+  ],
+  "notes": "Identical price and dividend components. Strategy deducts 0.10% fee drag per period; benchmark is gross but its 0.06% drag is known, so net-basis normalization deducts it."
+}

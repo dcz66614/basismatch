@@ -1,0 +1,12 @@
+Python 3.12.3 | Linux-7.0.0-56-generic-x86_64-with-glibc2.39 | CPUs: 4
+Seed 49; 3 repetitions per size; input generation excluded
+10,000 rows/series (20,000 input rows)
+  Repetitions (s): 0.970887, 0.970801, 0.953652
+  Min: 0.953652 s | Median: 0.970801 s
+  Process peak RSS increase over pre-timing high-water mark: 33.07 MiB
+  10,000-row median target <= 3 s: PASS
+20,000 rows/series (40,000 input rows)
+  Repetitions (s): 2.158907, 2.168578, 2.142974
+  Min: 2.142974 s | Median: 2.158907 s
+  Process peak RSS increase over pre-timing high-water mark: 67.02 MiB
+  20,000-row run is informational

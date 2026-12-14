@@ -1,0 +1,7 @@
+date,series_id,period_return,price_return,gross_dividend_yield,withholding_tax_rate,fx_rate_start,fx_rate_end,fee_drag
+2025-01-03,strategy,0.013,0.01,0.004,,,,0.001
+2025-01-06,strategy,-0.017,-0.02,0.004,,,,0.001
+2025-01-07,strategy,0.033,0.03,0.004,,,,0.001
+2025-01-03,benchmark,0.014,0.01,0.004,,,,0.0006
+2025-01-06,benchmark,-0.016,-0.02,0.004,,,,0.0006
+2025-01-07,benchmark,0.034,0.03,0.004,,,,0.0006

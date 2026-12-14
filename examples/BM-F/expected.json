@@ -1,0 +1,13 @@
+{
+  "preset_id": "BM-F",
+  "scenario": "Clean match",
+  "expected_verdict": "MATCH_DECLARED",
+  "expected_evidence_level": "declaration_only",
+  "strategy_cumulative": "0.010007936",
+  "benchmark_cumulative": "0.008008982",
+  "spread": "0.001998954",
+  "first_divergence_date": "2025-01-03",
+  "difference_fields": [],
+  "waterfall_step_order": [],
+  "notes": "Identical declarations, no component data: declaration-level match only."
+}

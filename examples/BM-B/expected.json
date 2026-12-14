@@ -1,0 +1,23 @@
+{
+  "preset_id": "BM-B",
+  "scenario": "Gross TR vs Net TR (withholding differs)",
+  "expected_verdict": "RECONCILED",
+  "strategy_raw_cumulative": "0.031700384",
+  "benchmark_cumulative": "0.028028298752",
+  "strategy_normalized_cumulative": "0.028028298752",
+  "raw_spread": "0.003672085248",
+  "normalized_spread": "0",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "component_reconciled",
+  "difference_fields": [
+    "return_basis"
+  ],
+  "waterfall_step_order": [
+    "dividend_basis",
+    "withholding",
+    "fee",
+    "fx",
+    "compounding"
+  ],
+  "notes": "Same price returns and dividend yield; only withholding treatment differs (30%)."
+}

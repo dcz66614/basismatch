@@ -1,0 +1,29 @@
+BasisMatch R2 clean-copy verification (FIX-R1-05)
+================================================
+
+Archive under test
+  SOURCE.zip SHA-256: 42e57c49a1f47cab6d86968848d40a5adabdb73ea119ef092166fb266e13238d
+  SOURCE.zip size:    1482442 bytes
+  SOURCE.zip files:   183
+  Packaging HEAD:     744b3de1da57914e5c22c18f0082a53ac6c443e2
+  Packaging was run twice; both archives byte-identical (cmp clean).
+
+Procedure (fresh directory, no repository state)
+  1. unzip SOURCE.zip into an empty directory.
+  2. Copy MANIFEST.sha256 (sidecar, distributed beside the archive) in and run:
+       sha256sum -c MANIFEST.sha256
+     Result: 183/183 OK, 0 failures.
+  3. python3 -m venv .venv        (Python 3.12.3)
+     .venv/bin/pip install -r requirements.lock
+     Result: exit 0. pip check: No broken requirements found.
+  4. .venv/bin/python -m pytest tests/ -q
+     Result: 5587 passed, exit 0.
+  5. PYTHONPATH=src .venv/bin/python scripts/validate_presets.py
+     (pytest reads pythonpath=src from pyproject.toml; the standalone script
+      needs it on the command line in a src-layout checkout.)
+     Result: BM-A..BM-G PASS, Summary: 7/7 passed, exit 0.
+
+This transcript is distributed beside the archive (like RELEASE_NOTES.md)
+because it records the archive's own SHA-256; it is not inside SOURCE.zip.
+It was committed to the repository after packaging and does not alter the
+frozen archive.

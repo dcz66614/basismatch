@@ -1,0 +1,7 @@
+Clean-copy verification transcript
+Date: 2026-12-13T20:39:48Z
+Environment: Python 3.12.3, Linux x86_64 (4 shared vCPU), unzip SOURCE.zip into clean dir, fresh venv, pip install -r requirements.lock (44 packages, from local pip cache; proxy retries observed, install completed), pip check: No broken requirements found.
+MANIFEST: sha256sum -c against shipped MANIFEST.sha256 -> 148/148 OK (0 failures).
+Full suite: 2143 passed in 25.51s.
+Presets: validate_presets 7/7 passed.
+BM smoke (audit_bundle): BM-A RECONCILED raw 0.004566048375 normalized -0.001525039625 (book 10.2 anchors exact); BM-B RECONCILED; BM-C MISMATCH_UNRESOLVED; BM-D RECONCILED; BM-E MATCH_DECLARED; BM-F MATCH_DECLARED; BM-G RECONCILED normalized 0.015729127102311887152777778.

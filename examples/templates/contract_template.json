@@ -1,0 +1,36 @@
+{
+  "schema": "basismatch.contract/1",
+  "frequency": "daily",
+  "date_semantics": "period_end",
+  "calendar_policy": "exact",
+  "base_currency": "USD",
+  "target": {
+    "return_basis": "net_total",
+    "fee_basis": "net",
+    "compounding": "geometric"
+  },
+  "series": {
+    "strategy": {
+      "label": "AI Strategy",
+      "return_basis": "net_total",
+      "fee_basis": "net",
+      "currency": "USD",
+      "calendar_id": "NYSE",
+      "valuation_cutoff": "NYSE_CLOSE",
+      "fx_fixing": null,
+      "source_name": "synthetic",
+      "methodology_url": null
+    },
+    "benchmark": {
+      "label": "DJIA Price Return",
+      "return_basis": "price",
+      "fee_basis": "gross",
+      "currency": "USD",
+      "calendar_id": "NYSE",
+      "valuation_cutoff": "NYSE_CLOSE",
+      "fx_fixing": null,
+      "source_name": "synthetic",
+      "methodology_url": null
+    }
+  }
+}

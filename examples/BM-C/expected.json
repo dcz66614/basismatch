@@ -1,0 +1,19 @@
+{
+  "preset_id": "BM-C",
+  "scenario": "USD vs EUR, FX components missing",
+  "expected_verdict": "MISMATCH_UNRESOLVED",
+  "required_evidence": [
+    "fx_rate_start",
+    "fx_rate_end"
+  ],
+  "strategy_cumulative": "0.014836056",
+  "benchmark_cumulative_eur": "0.01188395",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "insufficient",
+  "difference_fields": [
+    "currency",
+    "fx_fixing"
+  ],
+  "waterfall_step_order": [],
+  "notes": "Benchmark is EUR-denominated against a USD base; no fx_rate_start/fx_rate_end supplied, so normalization is impossible."
+}

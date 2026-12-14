@@ -1,0 +1,15 @@
+{
+  "preset_id": "BM-E",
+  "scenario": "Arithmetic vs Geometric source cumulative",
+  "expected_verdict": "MATCH_DECLARED",
+  "strategy_geometric_cumulative": "0.024947",
+  "benchmark_geometric_cumulative": "0.0186286",
+  "benchmark_reported_arithmetic_sum": "0.019",
+  "geometric_spread": "0.0063184",
+  "expected_warning_contains": "arithmetic",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "component_reconciled",
+  "difference_fields": [],
+  "waterfall_step_order": [],
+  "notes": "Contracts match; benchmark source cumulative was reported as an arithmetic sum and must be flagged and recomputed geometrically (book 6.4)."
+}

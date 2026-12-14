@@ -1,0 +1,200 @@
+# ISO 4217 List One alphabetic codes (178), pinned reference.
+# Source: SIX Group ISO 4217 List One (current currencies and funds,
+# Table A.1), including amendments through Amendment 180
+# (effective 2026-01-01).
+# Amendment facts: ANG moved to List Three by Amendment 176
+# (withdrawn 2025-03-31, replaced by XCG); XAD (Arab Accounting
+# Dinar, numeric 396, Arab Monetary Fund) added by Amendment 179;
+# BGN moved to List Three by Amendment 180 (withdrawn 2026-01-01,
+# Bulgaria euro adoption). CUC (Cuban convertible peso) is likewise
+# a List Three historic code (withdrawn 2021-06) and is excluded.
+# Verification (2026-12-13): codes cross-checked for exact set
+# equality against the SIX List One XML
+# (https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml,
+# accessed 2026-12-13) and SIX List Three XML (same host,
+# lists/list-three.xml, accessed 2026-12-13; ANG 2025-03,
+# BGN 2026-01, CUC 2021-06), and against two SIX-based references:
+# Wikipedia ISO 4217 active codes as of 2026-01-01
+# (https://en.wikipedia.org/wiki/ISO_4217) and iban.com currency
+# codes following the SIX list published 2026-09-17
+# (https://www.iban.com/currency-codes). All sources agree on the
+# 178-code set below. One code per line, sorted; lines starting
+# with # are comments.
+AED
+AFN
+ALL
+AMD
+AOA
+ARS
+AUD
+AWG
+AZN
+BAM
+BBD
+BDT
+BHD
+BIF
+BMD
+BND
+BOB
+BOV
+BRL
+BSD
+BTN
+BWP
+BYN
+BZD
+CAD
+CDF
+CHE
+CHF
+CHW
+CLF
+CLP
+CNY
+COP
+COU
+CRC
+CUP
+CVE
+CZK
+DJF
+DKK
+DOP
+DZD
+EGP
+ERN
+ETB
+EUR
+FJD
+FKP
+GBP
+GEL
+GHS
+GIP
+GMD
+GNF
+GTQ
+GYD
+HKD
+HNL
+HTG
+HUF
+IDR
+ILS
+INR
+IQD
+IRR
+ISK
+JMD
+JOD
+JPY
+KES
+KGS
+KHR
+KMF
+KPW
+KRW
+KWD
+KYD
+KZT
+LAK
+LBP
+LKR
+LRD
+LSL
+LYD
+MAD
+MDL
+MGA
+MKD
+MMK
+MNT
+MOP
+MRU
+MUR
+MVR
+MWK
+MXN
+MXV
+MYR
+MZN
+NAD
+NGN
+NIO
+NOK
+NPR
+NZD
+OMR
+PAB
+PEN
+PGK
+PHP
+PKR
+PLN
+PYG
+QAR
+RON
+RSD
+RUB
+RWF
+SAR
+SBD
+SCR
+SDG
+SEK
+SGD
+SHP
+SLE
+SOS
+SRD
+SSP
+STN
+SVC
+SYP
+SZL
+THB
+TJS
+TMT
+TND
+TOP
+TRY
+TTD
+TWD
+TZS
+UAH
+UGX
+USD
+USN
+UYI
+UYU
+UYW
+UZS
+VED
+VES
+VND
+VUV
+WST
+XAD
+XAF
+XAG
+XAU
+XBA
+XBB
+XBC
+XBD
+XCD
+XCG
+XDR
+XOF
+XPD
+XPF
+XPT
+XSU
+XTS
+XUA
+XXX
+YER
+ZAR
+ZMW
+ZWG

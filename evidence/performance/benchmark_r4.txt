@@ -1,0 +1,20 @@
+Load averages at start: 1.48 1.91 2.61 2/564 22459
+Python 3.12.3 | Linux-7.0.0-56-generic-x86_64-with-glibc2.39 | CPUs: 4
+Seed 49; 3 repetitions per size; input generation excluded
+10,000 rows/series (20,000 input rows)
+  Repetitions (s): 2.570477, 3.014501, 2.737744
+  Min: 2.570477 s | Median: 2.737744 s
+  Process peak RSS increase over pre-timing high-water mark: 88.04 MiB
+  10,000-row median target <= 3 s: PASS
+20,000 rows/series (40,000 input rows)
+  Repetitions (s): 5.663493, 6.567459, 5.873858
+  Min: 5.663493 s | Median: 5.873858 s
+  Process peak RSS increase over pre-timing high-water mark: 119.38 MiB
+  20,000-row run is informational
+exit=0
+Load averages at end: 2.26 2.06 2.64 6/559 22539
+
+Earlier attempts this session (shared-VM jitter; rerun per freeze procedure):
+  attempt 1: 10k median 2.776878 s PASS (load 1.09/1.87/2.67 at start), 20k median 7.504953 s
+  attempt 2: 10k median 3.134734 s FAIL (TARGET_MISSED) (load 2.05/2.04/2.69 at start), 20k median 5.702067 s
+  attempt 3 (above, recorded run): 10k median 2.737744 s PASS

@@ -1,0 +1,23 @@
+=== Correction (2026-12-13, GPT R1 P3) ===
+This run was recorded under high system load (loadavg 6.88/5.18/3.87 at the start).
+It is not a quiet-window result. The log was relabeled on 2026-12-13 per GPT R1 P3.
+The original header and content below are retained for provenance.
+
+=== quiet-window benchmark run ===
+Sun Dec 13 20:36:43 UTC 2026
+ 20:36:43 up 42 min,  0 user,  load average: 6.88, 5.18, 3.87
+Python 3.12.3
+Python 3.12.3 | Linux-7.0.0-56-generic-x86_64-with-glibc2.39 | CPUs: 4
+Seed 49; 3 repetitions per size; input generation excluded
+10,000 rows/series (20,000 input rows)
+  Repetitions (s): 1.159723, 1.236488, 1.397976
+  Min: 1.159723 s | Median: 1.236488 s
+  Process peak RSS increase over pre-timing high-water mark: 34.53 MiB
+  10,000-row median target <= 3 s: PASS
+20,000 rows/series (40,000 input rows)
+  Repetitions (s): 2.659263, 2.450042, 2.720129
+  Min: 2.450042 s | Median: 2.659263 s
+  Process peak RSS increase over pre-timing high-water mark: 66.42 MiB
+  20,000-row run is informational
+exit=0
+ 20:37:00 up 43 min,  0 user,  load average: 7.21, 5.33, 3.94

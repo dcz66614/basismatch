@@ -1,0 +1,30 @@
+{
+  "preset_id": "BM-A",
+  "scenario": "PR vs Gross TR (PROJECT_BOOK 10.2 hand-computed sample)",
+  "expected_verdict": "RECONCILED",
+  "strategy_cumulative": "0.024060048375",
+  "benchmark_raw_cumulative": "0.019494",
+  "benchmark_normalized_cumulative": "0.025585088",
+  "raw_spread": "0.004566048375",
+  "normalized_spread": "-0.001525039625",
+  "first_divergence_date": "2025-01-03",
+  "expected_evidence_level": "component_reconciled",
+  "difference_fields": [
+    "return_basis",
+    "fee_basis"
+  ],
+  "waterfall_step_order": [
+    "dividend_basis",
+    "withholding",
+    "fee",
+    "fx",
+    "compounding"
+  ],
+  "book_reference": {
+    "strategy_cumulative_pct_approx": "2.4060",
+    "benchmark_cumulative_pct": "1.9494",
+    "raw_spread_pp": "0.45660484",
+    "normalized_spread_pp": "-0.15250396"
+  },
+  "notes": "Target net_total/net; withholding 0 and benchmark fee_drag 0, so normalized benchmark equals its Gross TR cumulative (book 10.2)."
+}
